@@ -7,7 +7,7 @@ Just leaving some notes here
 - Provide a FreeBSD based operating system with a Desktop built using frameworks and languages that are compatible with the Mac
 - Provide Cocoa APIs and Objective C via GNUstep
 - Provide the complete Swift project packages.
-- Provide a module for calling Cocoa/Appkit from Swift
+- Provide a module for calling GNUstep's Cocoa/Appkit from Swift
 - Provide modules for interfacing with FreeBSD system features and libraries
 - Make all of this pretty :)
 
