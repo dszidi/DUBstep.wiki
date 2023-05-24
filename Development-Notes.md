@@ -19,4 +19,9 @@ Just leaving some notes here
 - Create a port for the Swift project
 - Get ISO image updated to latest FreeBSD
 - Figure out how to use gnustep-wrapper package
-- 
+- Fork the sombre theme
+- Get a replacement login manager (NextSpace, lightdm+ custom greeter, xdm, something else?)
+- Stop using windowmaker
+- Write a swift module for gnustep
+- Write GWorkspace with swift
+- Integrate GWorkspace with wlroots and switch to (x)Wayland
